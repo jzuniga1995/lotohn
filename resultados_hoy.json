@@ -1,23 +1,23 @@
 {
-  "fecha_actualizacion": "2026-11-29 03:09:25",
+  "fecha_actualizacion": "2026-11-29 17:09:30",
   "total_sorteos": 13,
   "sorteos": {
     "juga3_11am": {
       "origen": "etiqueta",
       "juego": "juga3_11am",
       "nombre_juego": "Jugá 3 11:00 AM",
-      "fecha_consulta": "2026-11-29 03:09:25",
-      "fecha_sorteo": "28-11",
-      "fecha_historial": "2026-11-28",
+      "fecha_consulta": "2026-11-29 17:09:29",
+      "fecha_sorteo": "29-11",
+      "fecha_historial": "2026-11-29",
       "hora_sorteo": "11:00 AM",
-      "numero_ganador": "645",
+      "numero_ganador": "585",
       "numeros_individuales": [
-        "6",
-        "4",
+        "5",
+        "8",
         "5"
       ],
       "numeros_adicionales": [
-        "645"
+        "585"
       ],
       "serie": null,
       "folio": null,
@@ -29,7 +29,7 @@
       "origen": "etiqueta",
       "juego": "juga3_3pm",
       "nombre_juego": "Jugá 3 3:00 PM",
-      "fecha_consulta": "2026-11-29 03:09:25",
+      "fecha_consulta": "2026-11-29 17:09:29",
       "fecha_sorteo": "28-11",
       "fecha_historial": "2026-11-28",
       "hora_sorteo": "3:00 PM",
@@ -52,7 +52,7 @@
       "origen": "etiqueta",
       "juego": "juga3_9pm",
       "nombre_juego": "Jugá 3 9:00 PM",
-      "fecha_consulta": "2026-11-29 03:09:25",
+      "fecha_consulta": "2026-11-29 17:09:30",
       "fecha_sorteo": "28-11",
       "fecha_historial": "2026-11-28",
       "hora_sorteo": "9:00 PM",
@@ -75,7 +75,7 @@
       "origen": "etiqueta",
       "juego": "super_premio",
       "nombre_juego": "Super Premio",
-      "fecha_consulta": "2026-11-29 03:09:25",
+      "fecha_consulta": "2026-11-29 17:09:30",
       "fecha_sorteo": "28-11",
       "fecha_historial": "2026-11-28",
       "hora_sorteo": "9:00 PM",
@@ -106,49 +106,49 @@
       "origen": "etiqueta",
       "juego": "diaria_11am",
       "nombre_juego": "La Diaria 11:00 AM",
-      "fecha_consulta": "2026-11-29 03:09:25",
-      "fecha_sorteo": "28-11",
-      "fecha_historial": "2026-11-28",
+      "fecha_consulta": "2026-11-29 17:09:29",
+      "fecha_sorteo": "29-11",
+      "fecha_historial": "2026-11-29",
       "hora_sorteo": "11:00 AM",
-      "numero_ganador": "59",
+      "numero_ganador": "90",
       "numeros_individuales": [
-        "59",
-        "Selva",
-        "JG",
-        "9"
+        "90",
+        "Lentes",
+        "5X",
+        "4"
       ],
       "numeros_adicionales": [
-        "59",
-        "Selva",
-        "JG",
-        "9"
+        "90",
+        "Lentes",
+        "5X",
+        "4"
       ],
       "serie": null,
       "folio": null,
       "estado": "completado",
       "logo_url": "/logos/diaria_11am.png",
       "extras": {
-        "figura": "Selva",
-        "multiplicador": "JG",
-        "adicional": "9"
+        "figura": "Lentes",
+        "multiplicador": "5X",
+        "adicional": "4"
       }
     },
     "premia2_11am": {
       "origen": "etiqueta",
       "juego": "premia2_11am",
       "nombre_juego": "Premia 2 11:00 AM",
-      "fecha_consulta": "2026-11-29 03:09:25",
-      "fecha_sorteo": "28-11",
-      "fecha_historial": "2026-11-28",
+      "fecha_consulta": "2026-11-29 17:09:29",
+      "fecha_sorteo": "29-11",
+      "fecha_historial": "2026-11-29",
       "hora_sorteo": "11:00 AM",
-      "numero_ganador": "59",
+      "numero_ganador": "67",
       "numeros_individuales": [
-        "59",
-        "91"
+        "67",
+        "64"
       ],
       "numeros_adicionales": [
-        "59",
-        "91"
+        "67",
+        "64"
       ],
       "serie": null,
       "folio": null,
@@ -160,20 +160,20 @@
       "origen": "etiqueta",
       "juego": "pega_3_11am",
       "nombre_juego": "Pega 3 11:00 AM",
-      "fecha_consulta": "2026-11-29 03:09:25",
-      "fecha_sorteo": "28-11",
-      "fecha_historial": "2026-11-28",
+      "fecha_consulta": "2026-11-29 17:09:29",
+      "fecha_sorteo": "29-11",
+      "fecha_historial": "2026-11-29",
       "hora_sorteo": "11:00 AM",
-      "numero_ganador": "45",
+      "numero_ganador": "92",
       "numeros_individuales": [
-        "45",
-        "22",
-        "81"
+        "92",
+        "15",
+        "75"
       ],
       "numeros_adicionales": [
-        "45",
-        "22",
-        "81"
+        "92",
+        "15",
+        "75"
       ],
       "serie": null,
       "folio": null,
@@ -185,7 +185,7 @@
       "origen": "etiqueta",
       "juego": "diaria_3pm",
       "nombre_juego": "La Diaria 3:00 PM",
-      "fecha_consulta": "2026-11-29 03:09:25",
+      "fecha_consulta": "2026-11-29 17:09:30",
       "fecha_sorteo": "28-11",
       "fecha_historial": "2026-11-28",
       "hora_sorteo": "3:00 PM",
@@ -216,7 +216,7 @@
       "origen": "etiqueta",
       "juego": "premia2_3pm",
       "nombre_juego": "Premia 2 3:00 PM",
-      "fecha_consulta": "2026-11-29 03:09:25",
+      "fecha_consulta": "2026-11-29 17:09:30",
       "fecha_sorteo": "28-11",
       "fecha_historial": "2026-11-28",
       "hora_sorteo": "3:00 PM",
@@ -239,7 +239,7 @@
       "origen": "etiqueta",
       "juego": "pega_3_3pm",
       "nombre_juego": "Pega 3 3:00 PM",
-      "fecha_consulta": "2026-11-29 03:09:25",
+      "fecha_consulta": "2026-11-29 17:09:30",
       "fecha_sorteo": "28-11",
       "fecha_historial": "2026-11-28",
       "hora_sorteo": "3:00 PM",
@@ -264,7 +264,7 @@
       "origen": "etiqueta",
       "juego": "diaria_9pm",
       "nombre_juego": "La Diaria 9:00 PM",
-      "fecha_consulta": "2026-11-29 03:09:25",
+      "fecha_consulta": "2026-11-29 17:09:30",
       "fecha_sorteo": "28-11",
       "fecha_historial": "2026-11-28",
       "hora_sorteo": "9:00 PM",
@@ -295,7 +295,7 @@
       "origen": "etiqueta",
       "juego": "premia2_9pm",
       "nombre_juego": "Premia 2 9:00 PM",
-      "fecha_consulta": "2026-11-29 03:09:25",
+      "fecha_consulta": "2026-11-29 17:09:30",
       "fecha_sorteo": "28-11",
       "fecha_historial": "2026-11-28",
       "hora_sorteo": "9:00 PM",
@@ -318,7 +318,7 @@
       "origen": "etiqueta",
       "juego": "pega_3_9pm",
       "nombre_juego": "Pega 3 9:00 PM",
-      "fecha_consulta": "2026-11-29 03:09:25",
+      "fecha_consulta": "2026-11-29 17:09:30",
       "fecha_sorteo": "28-11",
       "fecha_historial": "2026-11-28",
       "hora_sorteo": "9:00 PM",
