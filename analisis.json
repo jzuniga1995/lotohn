@@ -1,58 +1,58 @@
 {
   "fecha": "2026-12-02",
-  "generado_en": "2026-12-02T21:09:45Z",
+  "generado_en": "2026-12-03T03:09:36Z",
   "juegos": {
     "juga3": {
-      "patrones": "Más frecuentes: 621(1v), 543(1v), 957(1v) en 30 sorteos analizados.",
-      "tendencias": "Los números 621, 543, 957 son frecuentes tanto en el historial como en sorteos recientes.",
+      "patrones": "Más frecuentes: 621(1v), 543(1v), 084(1v) en 30 sorteos analizados.",
+      "tendencias": "Los números 621, 543, 084 son frecuentes tanto en el historial como en sorteos recientes.",
       "sugerencias": [
         "621",
         "543",
-        "957"
+        "084"
       ],
       "advertencia": "La lotería es un juego de azar. Juega con responsabilidad.",
       "sorteos_analizados": 30
     },
     "pega_3": {
-      "patrones": "Más frecuentes: 09(3v), 29(3v), 92(3v) en 90 sorteos analizados.",
-      "tendencias": "Los números 70, 09 son frecuentes tanto en el historial como en sorteos recientes.",
+      "patrones": "Más frecuentes: 09(3v), 99(3v), 29(3v) en 90 sorteos analizados.",
+      "tendencias": "Los números 99, 09 son frecuentes tanto en el historial como en sorteos recientes.",
       "sugerencias": [
-        "01-09-29",
-        "29-62-70",
-        "01-09-92"
+        "09-70-99",
+        "01-22-99",
+        "09-29-70"
       ],
       "advertencia": "La lotería es un juego de azar. Juega con responsabilidad.",
       "sorteos_analizados": 30
     },
     "premia2": {
-      "patrones": "Más frecuentes: 90(4v), 72(2v), 59(2v) en 60 sorteos analizados.",
-      "tendencias": "Los números 72 son frecuentes tanto en el historial como en sorteos recientes.",
+      "patrones": "Más frecuentes: 90(5v), 72(2v), 82(2v) en 60 sorteos analizados.",
+      "tendencias": "Los números 72, 82 son frecuentes tanto en el historial como en sorteos recientes.",
       "sugerencias": [
-        "72-84",
-        "67-84",
-        "64-90"
+        "72-91",
+        "84-91",
+        "67-90"
       ],
       "advertencia": "La lotería es un juego de azar. Juega con responsabilidad.",
       "sorteos_analizados": 30
     },
     "la_diaria": {
-      "patrones": "Más frecuentes: 08(7v), 00(6v), 07(6v) en 60 sorteos analizados.",
+      "patrones": "Más frecuentes: 08(7v), 07(6v), 00(5v) en 60 sorteos analizados.",
       "tendencias": "Los números 07, 00, 03 son frecuentes tanto en el historial como en sorteos recientes.",
       "sugerencias": [
         "08",
-        "00",
-        "07"
+        "07",
+        "00"
       ],
       "advertencia": "La lotería es un juego de azar. Juega con responsabilidad.",
       "sorteos_analizados": 30
     },
     "super_premio": {
-      "patrones": "Más frecuentes: 07(9v), 29(9v), 14(8v) en 180 sorteos analizados.",
+      "patrones": "Más frecuentes: 14(9v), 07(9v), 23(8v) en 180 sorteos analizados.",
       "tendencias": "Los números 14 son frecuentes tanto en el historial como en sorteos recientes.",
       "sugerencias": [
-        "07-14-20-23-29-31",
-        "03-05-17-19-24-32",
-        "01-04-10-15-18-22"
+        "02-07-14-23-29-31",
+        "03-05-18-20-24-32",
+        "01-06-11-16-19-22"
       ],
       "advertencia": "La lotería es un juego de azar. Juega con responsabilidad.",
       "sorteos_analizados": 30
