@@ -1,58 +1,58 @@
 {
   "fecha": "2026-12-05",
-  "generado_en": "2026-12-05T21:09:35Z",
+  "generado_en": "2026-12-06T03:09:34Z",
   "juegos": {
     "juga3": {
-      "patrones": "Más frecuentes: 765(1v), 911(1v), 694(1v) en 30 sorteos analizados.",
-      "tendencias": "Los números 765, 911, 694 son frecuentes tanto en el historial como en sorteos recientes.",
+      "patrones": "Más frecuentes: 765(1v), 911(1v), 381(1v) en 30 sorteos analizados.",
+      "tendencias": "Los números 765, 911, 381 son frecuentes tanto en el historial como en sorteos recientes.",
       "sugerencias": [
         "765",
         "911",
-        "694"
+        "381"
       ],
       "advertencia": "La lotería es un juego de azar. Juega con responsabilidad.",
       "sorteos_analizados": 30
     },
     "pega_3": {
-      "patrones": "Más frecuentes: 53(3v), 26(3v), 38(3v) en 90 sorteos analizados.",
-      "tendencias": "Los números 53, 26, 38 son frecuentes tanto en el historial como en sorteos recientes.",
+      "patrones": "Más frecuentes: 53(3v), 26(3v), 19(3v) en 90 sorteos analizados.",
+      "tendencias": "Los números 53, 38 son frecuentes tanto en el historial como en sorteos recientes.",
       "sugerencias": [
-        "26-53-66",
-        "01-26-99",
-        "38-53-66"
+        "01-26-53",
+        "26-66-89",
+        "01-19-53"
       ],
       "advertencia": "La lotería es un juego de azar. Juega con responsabilidad.",
       "sorteos_analizados": 30
     },
     "premia2": {
-      "patrones": "Más frecuentes: 90(5v), 59(3v), 50(2v) en 60 sorteos analizados.",
+      "patrones": "Más frecuentes: 90(5v), 91(3v), 59(3v) en 60 sorteos analizados.",
       "tendencias": "Los números 50 son frecuentes tanto en el historial como en sorteos recientes.",
       "sugerencias": [
-        "53-59",
-        "46-53",
+        "67-91",
+        "46-67",
         "87-90"
       ],
       "advertencia": "La lotería es un juego de azar. Juega con responsabilidad.",
       "sorteos_analizados": 30
     },
     "la_diaria": {
-      "patrones": "Más frecuentes: 07(7v), 06(6v), 08(6v) en 60 sorteos analizados.",
-      "tendencias": "Los números 07, 03, 04 son frecuentes tanto en el historial como en sorteos recientes.",
+      "patrones": "Más frecuentes: 07(7v), 03(5v), 06(5v) en 60 sorteos analizados.",
+      "tendencias": "Los números 03, 09, 07 son frecuentes tanto en el historial como en sorteos recientes.",
       "sugerencias": [
         "07",
-        "06",
-        "08"
+        "03",
+        "06"
       ],
       "advertencia": "La lotería es un juego de azar. Juega con responsabilidad.",
       "sorteos_analizados": 30
     },
     "super_premio": {
-      "patrones": "Más frecuentes: 14(9v), 07(9v), 23(8v) en 180 sorteos analizados.",
+      "patrones": "Más frecuentes: 14(9v), 07(9v), 09(8v) en 180 sorteos analizados.",
       "tendencias": "Los números 14 son frecuentes tanto en el historial como en sorteos recientes.",
       "sugerencias": [
-        "02-07-14-23-29-31",
-        "03-05-18-20-24-32",
-        "01-06-11-16-19-22"
+        "07-09-14-23-29-31",
+        "02-08-18-20-24-32",
+        "01-04-11-16-19-22"
       ],
       "advertencia": "La lotería es un juego de azar. Juega con responsabilidad.",
       "sorteos_analizados": 30
