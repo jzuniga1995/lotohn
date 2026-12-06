@@ -1,21 +1,21 @@
 {
   "fecha": "2026-12-06",
-  "generado_en": "2026-12-06T17:10:32Z",
+  "generado_en": "2026-12-06T21:09:34Z",
   "juegos": {
     "juga3": {
-      "patrones": "Más frecuentes: 765(1v), 911(1v), 381(1v) en 30 sorteos analizados.",
-      "tendencias": "Los números 765, 911, 381 son frecuentes tanto en el historial como en sorteos recientes.",
+      "patrones": "Más frecuentes: 127(1v), 135(1v), 765(1v) en 30 sorteos analizados.",
+      "tendencias": "Los números 127, 135, 765 son frecuentes tanto en el historial como en sorteos recientes.",
       "sugerencias": [
-        "765",
-        "911",
-        "381"
+        "127",
+        "135",
+        "765"
       ],
       "advertencia": "La lotería es un juego de azar. Juega con responsabilidad.",
       "sorteos_analizados": 30
     },
     "pega_3": {
       "patrones": "Más frecuentes: 26(4v), 72(3v), 53(3v) en 90 sorteos analizados.",
-      "tendencias": "Los números 26, 53, 38 son frecuentes tanto en el historial como en sorteos recientes.",
+      "tendencias": "Los números 26, 72 son frecuentes tanto en el historial como en sorteos recientes.",
       "sugerencias": [
         "01-26-72",
         "66-72-89",
@@ -26,18 +26,18 @@
     },
     "premia2": {
       "patrones": "Más frecuentes: 90(5v), 82(3v), 91(3v) en 60 sorteos analizados.",
-      "tendencias": "Los números 82, 50 son frecuentes tanto en el historial como en sorteos recientes.",
+      "tendencias": "Los números 82 son frecuentes tanto en el historial como en sorteos recientes.",
       "sugerencias": [
-        "15-82",
-        "15-67",
-        "46-90"
+        "67-82",
+        "46-67",
+        "87-90"
       ],
       "advertencia": "La lotería es un juego de azar. Juega con responsabilidad.",
       "sorteos_analizados": 30
     },
     "la_diaria": {
-      "patrones": "Más frecuentes: 07(7v), 08(6v), 03(5v) en 60 sorteos analizados.",
-      "tendencias": "Los números 09, 08, 07 son frecuentes tanto en el historial como en sorteos recientes.",
+      "patrones": "Más frecuentes: 07(8v), 08(6v), 03(5v) en 60 sorteos analizados.",
+      "tendencias": "Los números 07, 08 son frecuentes tanto en el historial como en sorteos recientes.",
       "sugerencias": [
         "07",
         "08",
