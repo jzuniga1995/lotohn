@@ -1,14 +1,14 @@
 {
   "fecha": "2026-12-07",
-  "generado_en": "2026-12-07T17:09:33Z",
+  "generado_en": "2026-12-07T21:09:32Z",
   "juegos": {
     "juga3": {
-      "patrones": "Más frecuentes: 692(1v), 127(1v), 135(1v) en 30 sorteos analizados.",
-      "tendencias": "Los números 692, 127, 135 son frecuentes tanto en el historial como en sorteos recientes.",
+      "patrones": "Más frecuentes: 692(1v), 895(1v), 127(1v) en 30 sorteos analizados.",
+      "tendencias": "Los números 692, 895, 127 son frecuentes tanto en el historial como en sorteos recientes.",
       "sugerencias": [
         "692",
-        "127",
-        "135"
+        "895",
+        "127"
       ],
       "advertencia": "La lotería es un juego de azar. Juega con responsabilidad.",
       "sorteos_analizados": 30
@@ -25,23 +25,23 @@
       "sorteos_analizados": 30
     },
     "premia2": {
-      "patrones": "Más frecuentes: 90(5v), 82(3v), 91(3v) en 60 sorteos analizados.",
-      "tendencias": "Los números 82 son frecuentes tanto en el historial como en sorteos recientes.",
+      "patrones": "Más frecuentes: 90(5v), 91(3v), 59(3v) en 60 sorteos analizados.",
+      "tendencias": "Los números 15 son frecuentes tanto en el historial como en sorteos recientes.",
       "sugerencias": [
-        "50-82",
-        "50-67",
-        "46-90"
+        "35-91",
+        "35-50",
+        "67-90"
       ],
       "advertencia": "La lotería es un juego de azar. Juega con responsabilidad.",
       "sorteos_analizados": 30
     },
     "la_diaria": {
-      "patrones": "Más frecuentes: 07(7v), 09(5v), 08(5v) en 60 sorteos analizados.",
-      "tendencias": "Los números 09, 07 son frecuentes tanto en el historial como en sorteos recientes.",
+      "patrones": "Más frecuentes: 08(6v), 07(6v), 09(5v) en 60 sorteos analizados.",
+      "tendencias": "Los números 08, 07, 09 son frecuentes tanto en el historial como en sorteos recientes.",
       "sugerencias": [
+        "08",
         "07",
-        "09",
-        "08"
+        "09"
       ],
       "advertencia": "La lotería es un juego de azar. Juega con responsabilidad.",
       "sorteos_analizados": 30
