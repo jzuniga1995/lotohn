@@ -1,21 +1,21 @@
 {
   "fecha": "2026-12-07",
-  "generado_en": "2026-12-07T21:09:32Z",
+  "generado_en": "2026-12-08T03:09:35Z",
   "juegos": {
     "juga3": {
-      "patrones": "Más frecuentes: 692(1v), 895(1v), 127(1v) en 30 sorteos analizados.",
-      "tendencias": "Los números 692, 895, 127 son frecuentes tanto en el historial como en sorteos recientes.",
+      "patrones": "Más frecuentes: 692(1v), 895(1v), 748(1v) en 30 sorteos analizados.",
+      "tendencias": "Los números 692, 895, 748 son frecuentes tanto en el historial como en sorteos recientes.",
       "sugerencias": [
         "692",
         "895",
-        "127"
+        "748"
       ],
       "advertencia": "La lotería es un juego de azar. Juega con responsabilidad.",
       "sorteos_analizados": 30
     },
     "pega_3": {
       "patrones": "Más frecuentes: 26(4v), 72(3v), 53(3v) en 90 sorteos analizados.",
-      "tendencias": "Los números 26 son frecuentes tanto en el historial como en sorteos recientes.",
+      "tendencias": "Últimos sorteos muestran números distintos al patrón histórico: 50, 00, 70.",
       "sugerencias": [
         "01-26-72",
         "66-72-89",
@@ -25,7 +25,7 @@
       "sorteos_analizados": 30
     },
     "premia2": {
-      "patrones": "Más frecuentes: 90(5v), 91(3v), 59(3v) en 60 sorteos analizados.",
+      "patrones": "Más frecuentes: 90(4v), 91(3v), 59(3v) en 60 sorteos analizados.",
       "tendencias": "Los números 15 son frecuentes tanto en el historial como en sorteos recientes.",
       "sugerencias": [
         "35-91",
