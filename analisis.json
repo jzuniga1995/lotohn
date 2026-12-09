@@ -1,14 +1,14 @@
 {
   "fecha": "2026-12-08",
-  "generado_en": "2026-12-08T21:09:32Z",
+  "generado_en": "2026-12-09T03:09:30Z",
   "juegos": {
     "juga3": {
-      "patrones": "Más frecuentes: 066(1v), 427(1v), 692(1v) en 30 sorteos analizados.",
-      "tendencias": "Los números 066, 427, 692 son frecuentes tanto en el historial como en sorteos recientes.",
+      "patrones": "Más frecuentes: 621(2v), 066(1v), 427(1v) en 30 sorteos analizados.",
+      "tendencias": "Los números 066, 427, 621 son frecuentes tanto en el historial como en sorteos recientes.",
       "sugerencias": [
+        "621",
         "066",
-        "427",
-        "692"
+        "427"
       ],
       "advertencia": "La lotería es un juego de azar. Juega con responsabilidad.",
       "sorteos_analizados": 30
@@ -25,10 +25,10 @@
       "sorteos_analizados": 30
     },
     "premia2": {
-      "patrones": "Más frecuentes: 90(4v), 91(3v), 59(3v) en 60 sorteos analizados.",
-      "tendencias": "Los números 51, 50 son frecuentes tanto en el historial como en sorteos recientes.",
+      "patrones": "Más frecuentes: 90(4v), 50(2v), 51(2v) en 60 sorteos analizados.",
+      "tendencias": "Los números 51, 50, 72 son frecuentes tanto en el historial como en sorteos recientes.",
       "sugerencias": [
-        "15-91",
+        "15-50",
         "15-82",
         "35-90"
       ],
@@ -36,12 +36,12 @@
       "sorteos_analizados": 30
     },
     "la_diaria": {
-      "patrones": "Más frecuentes: 07(7v), 09(5v), 08(5v) en 60 sorteos analizados.",
+      "patrones": "Más frecuentes: 07(7v), 08(5v), 03(5v) en 60 sorteos analizados.",
       "tendencias": "Los números 08, 07, 00 son frecuentes tanto en el historial como en sorteos recientes.",
       "sugerencias": [
         "07",
-        "09",
-        "08"
+        "08",
+        "03"
       ],
       "advertencia": "La lotería es un juego de azar. Juega con responsabilidad.",
       "sorteos_analizados": 30
