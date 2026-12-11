@@ -1,12 +1,12 @@
 {
-  "fecha_actualizacion": "2026-12-11 17:09:52",
+  "fecha_actualizacion": "2026-12-11 21:09:42",
   "total_sorteos": 13,
   "sorteos": {
     "juga3_11am": {
-      "origen": "pagina_juego",
+      "origen": "etiqueta",
       "juego": "juga3_11am",
       "nombre_juego": "Jugá 3 11:00 AM",
-      "fecha_consulta": "2026-12-11 17:09:32",
+      "fecha_consulta": "2026-12-11 21:09:42",
       "fecha_sorteo": "11-12",
       "fecha_historial": "2026-12-11",
       "hora_sorteo": "11:00 AM",
@@ -26,21 +26,21 @@
       "extras": {}
     },
     "juga3_3pm": {
-      "origen": "pagina_juego",
+      "origen": "etiqueta",
       "juego": "juga3_3pm",
       "nombre_juego": "Jugá 3 3:00 PM",
-      "fecha_consulta": "2026-12-11 17:09:34",
-      "fecha_sorteo": "10-12",
-      "fecha_historial": "2026-12-10",
+      "fecha_consulta": "2026-12-11 21:09:42",
+      "fecha_sorteo": "11-12",
+      "fecha_historial": "2026-12-11",
       "hora_sorteo": "3:00 PM",
-      "numero_ganador": "172",
+      "numero_ganador": "492",
       "numeros_individuales": [
-        "1",
-        "7",
+        "4",
+        "9",
         "2"
       ],
       "numeros_adicionales": [
-        "172"
+        "492"
       ],
       "serie": null,
       "folio": null,
@@ -49,10 +49,10 @@
       "extras": {}
     },
     "juga3_9pm": {
-      "origen": "pagina_juego",
+      "origen": "etiqueta",
       "juego": "juga3_9pm",
       "nombre_juego": "Jugá 3 9:00 PM",
-      "fecha_consulta": "2026-12-11 17:09:35",
+      "fecha_consulta": "2026-12-11 21:09:42",
       "fecha_sorteo": "10-12",
       "fecha_historial": "2026-12-10",
       "hora_sorteo": "9:00 PM",
@@ -72,10 +72,10 @@
       "extras": {}
     },
     "super_premio": {
-      "origen": "pagina_juego",
+      "origen": "etiqueta",
       "juego": "super_premio",
       "nombre_juego": "Super Premio",
-      "fecha_consulta": "2026-12-11 17:09:52",
+      "fecha_consulta": "2026-12-11 21:09:42",
       "fecha_sorteo": "09-12",
       "fecha_historial": "2026-12-09",
       "hora_sorteo": "9:00 PM",
@@ -103,10 +103,10 @@
       "extras": {}
     },
     "diaria_11am": {
-      "origen": "pagina_juego",
+      "origen": "etiqueta",
       "juego": "diaria_11am",
       "nombre_juego": "La Diaria 11:00 AM",
-      "fecha_consulta": "2026-12-11 17:09:47",
+      "fecha_consulta": "2026-12-11 21:09:42",
       "fecha_sorteo": "11-12",
       "fecha_historial": "2026-12-11",
       "hora_sorteo": "11:00 AM",
@@ -134,10 +134,10 @@
       }
     },
     "premia2_11am": {
-      "origen": "pagina_juego",
+      "origen": "etiqueta",
       "juego": "premia2_11am",
       "nombre_juego": "Premia 2 11:00 AM",
-      "fecha_consulta": "2026-12-11 17:09:37",
+      "fecha_consulta": "2026-12-11 21:09:42",
       "fecha_sorteo": "11-12",
       "fecha_historial": "2026-12-11",
       "hora_sorteo": "11:00 AM",
@@ -157,10 +157,10 @@
       "extras": {}
     },
     "pega_3_11am": {
-      "origen": "pagina_juego",
+      "origen": "etiqueta",
       "juego": "pega_3_11am",
       "nombre_juego": "Pega 3 11:00 AM",
-      "fecha_consulta": "2026-12-11 17:09:42",
+      "fecha_consulta": "2026-12-11 21:09:42",
       "fecha_sorteo": "11-12",
       "fecha_historial": "2026-12-11",
       "hora_sorteo": "11:00 AM",
@@ -182,52 +182,52 @@
       "extras": {}
     },
     "diaria_3pm": {
-      "origen": "pagina_juego",
+      "origen": "etiqueta",
       "juego": "diaria_3pm",
       "nombre_juego": "La Diaria 3:00 PM",
-      "fecha_consulta": "2026-12-11 17:09:49",
-      "fecha_sorteo": "10-12",
-      "fecha_historial": "2026-12-10",
+      "fecha_consulta": "2026-12-11 21:09:42",
+      "fecha_sorteo": "11-12",
+      "fecha_historial": "2026-12-11",
       "hora_sorteo": "3:00 PM",
-      "numero_ganador": "68",
+      "numero_ganador": "55",
       "numeros_individuales": [
-        "68",
-        "Ladrón",
+        "55",
+        "Olas",
         "2X",
-        "7"
+        "5"
       ],
       "numeros_adicionales": [
-        "68",
-        "Ladrón",
+        "55",
+        "Olas",
         "2X",
-        "7"
+        "5"
       ],
       "serie": null,
       "folio": null,
       "estado": "completado",
       "logo_url": "/logos/diaria_3pm.png",
       "extras": {
-        "figura": "Ladrón",
+        "figura": "Olas",
         "multiplicador": "2X",
-        "adicional": "7"
+        "adicional": "5"
       }
     },
     "premia2_3pm": {
-      "origen": "pagina_juego",
+      "origen": "etiqueta",
       "juego": "premia2_3pm",
       "nombre_juego": "Premia 2 3:00 PM",
-      "fecha_consulta": "2026-12-11 17:09:39",
-      "fecha_sorteo": "10-12",
-      "fecha_historial": "2026-12-10",
+      "fecha_consulta": "2026-12-11 21:09:42",
+      "fecha_sorteo": "11-12",
+      "fecha_historial": "2026-12-11",
       "hora_sorteo": "3:00 PM",
-      "numero_ganador": "65",
+      "numero_ganador": "84",
       "numeros_individuales": [
-        "65",
-        "13"
+        "84",
+        "38"
       ],
       "numeros_adicionales": [
-        "65",
-        "13"
+        "84",
+        "38"
       ],
       "serie": null,
       "folio": null,
@@ -236,23 +236,23 @@
       "extras": {}
     },
     "pega_3_3pm": {
-      "origen": "pagina_juego",
+      "origen": "etiqueta",
       "juego": "pega_3_3pm",
       "nombre_juego": "Pega 3 3:00 PM",
-      "fecha_consulta": "2026-12-11 17:09:44",
-      "fecha_sorteo": "10-12",
-      "fecha_historial": "2026-12-10",
+      "fecha_consulta": "2026-12-11 21:09:42",
+      "fecha_sorteo": "11-12",
+      "fecha_historial": "2026-12-11",
       "hora_sorteo": "3:00 PM",
-      "numero_ganador": "69",
+      "numero_ganador": "76",
       "numeros_individuales": [
-        "69",
-        "35",
-        "53"
+        "76",
+        "87",
+        "75"
       ],
       "numeros_adicionales": [
-        "69",
-        "35",
-        "53"
+        "76",
+        "87",
+        "75"
       ],
       "serie": null,
       "folio": null,
@@ -261,10 +261,10 @@
       "extras": {}
     },
     "diaria_9pm": {
-      "origen": "pagina_juego",
+      "origen": "etiqueta",
       "juego": "diaria_9pm",
       "nombre_juego": "La Diaria 9:00 PM",
-      "fecha_consulta": "2026-12-11 17:09:51",
+      "fecha_consulta": "2026-12-11 21:09:42",
       "fecha_sorteo": "10-12",
       "fecha_historial": "2026-12-10",
       "hora_sorteo": "9:00 PM",
@@ -292,10 +292,10 @@
       }
     },
     "premia2_9pm": {
-      "origen": "pagina_juego",
+      "origen": "etiqueta",
       "juego": "premia2_9pm",
       "nombre_juego": "Premia 2 9:00 PM",
-      "fecha_consulta": "2026-12-11 17:09:41",
+      "fecha_consulta": "2026-12-11 21:09:42",
       "fecha_sorteo": "10-12",
       "fecha_historial": "2026-12-10",
       "hora_sorteo": "9:00 PM",
@@ -315,10 +315,10 @@
       "extras": {}
     },
     "pega_3_9pm": {
-      "origen": "pagina_juego",
+      "origen": "etiqueta",
       "juego": "pega_3_9pm",
       "nombre_juego": "Pega 3 9:00 PM",
-      "fecha_consulta": "2026-12-11 17:09:46",
+      "fecha_consulta": "2026-12-11 21:09:42",
       "fecha_sorteo": "10-12",
       "fecha_historial": "2026-12-10",
       "hora_sorteo": "9:00 PM",
