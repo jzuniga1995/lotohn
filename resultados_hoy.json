@@ -1,12 +1,12 @@
 {
-  "fecha_actualizacion": "2026-12-10 21:09:31",
+  "fecha_actualizacion": "2026-12-11 03:09:29",
   "total_sorteos": 13,
   "sorteos": {
     "juga3_11am": {
       "origen": "etiqueta",
       "juego": "juga3_11am",
       "nombre_juego": "Jugá 3 11:00 AM",
-      "fecha_consulta": "2026-12-10 21:09:31",
+      "fecha_consulta": "2026-12-11 03:09:29",
       "fecha_sorteo": "10-12",
       "fecha_historial": "2026-12-10",
       "hora_sorteo": "11:00 AM",
@@ -29,7 +29,7 @@
       "origen": "etiqueta",
       "juego": "juga3_3pm",
       "nombre_juego": "Jugá 3 3:00 PM",
-      "fecha_consulta": "2026-12-10 21:09:31",
+      "fecha_consulta": "2026-12-11 03:09:29",
       "fecha_sorteo": "10-12",
       "fecha_historial": "2026-12-10",
       "hora_sorteo": "3:00 PM",
@@ -52,18 +52,18 @@
       "origen": "etiqueta",
       "juego": "juga3_9pm",
       "nombre_juego": "Jugá 3 9:00 PM",
-      "fecha_consulta": "2026-12-10 21:09:31",
-      "fecha_sorteo": "09-12",
-      "fecha_historial": "2026-12-09",
+      "fecha_consulta": "2026-12-11 03:09:29",
+      "fecha_sorteo": "10-12",
+      "fecha_historial": "2026-12-10",
       "hora_sorteo": "9:00 PM",
-      "numero_ganador": "022",
+      "numero_ganador": "200",
       "numeros_individuales": [
-        "0",
         "2",
-        "2"
+        "0",
+        "0"
       ],
       "numeros_adicionales": [
-        "022"
+        "200"
       ],
       "serie": null,
       "folio": null,
@@ -75,7 +75,7 @@
       "origen": "etiqueta",
       "juego": "super_premio",
       "nombre_juego": "Super Premio",
-      "fecha_consulta": "2026-12-10 21:09:31",
+      "fecha_consulta": "2026-12-11 03:09:29",
       "fecha_sorteo": "09-12",
       "fecha_historial": "2026-12-09",
       "hora_sorteo": "9:00 PM",
@@ -106,7 +106,7 @@
       "origen": "etiqueta",
       "juego": "diaria_11am",
       "nombre_juego": "La Diaria 11:00 AM",
-      "fecha_consulta": "2026-12-10 21:09:31",
+      "fecha_consulta": "2026-12-11 03:09:29",
       "fecha_sorteo": "10-12",
       "fecha_historial": "2026-12-10",
       "hora_sorteo": "11:00 AM",
@@ -137,7 +137,7 @@
       "origen": "etiqueta",
       "juego": "premia2_11am",
       "nombre_juego": "Premia 2 11:00 AM",
-      "fecha_consulta": "2026-12-10 21:09:31",
+      "fecha_consulta": "2026-12-11 03:09:29",
       "fecha_sorteo": "10-12",
       "fecha_historial": "2026-12-10",
       "hora_sorteo": "11:00 AM",
@@ -160,7 +160,7 @@
       "origen": "etiqueta",
       "juego": "pega_3_11am",
       "nombre_juego": "Pega 3 11:00 AM",
-      "fecha_consulta": "2026-12-10 21:09:31",
+      "fecha_consulta": "2026-12-11 03:09:29",
       "fecha_sorteo": "10-12",
       "fecha_historial": "2026-12-10",
       "hora_sorteo": "11:00 AM",
@@ -185,7 +185,7 @@
       "origen": "etiqueta",
       "juego": "diaria_3pm",
       "nombre_juego": "La Diaria 3:00 PM",
-      "fecha_consulta": "2026-12-10 21:09:31",
+      "fecha_consulta": "2026-12-11 03:09:29",
       "fecha_sorteo": "10-12",
       "fecha_historial": "2026-12-10",
       "hora_sorteo": "3:00 PM",
@@ -216,7 +216,7 @@
       "origen": "etiqueta",
       "juego": "premia2_3pm",
       "nombre_juego": "Premia 2 3:00 PM",
-      "fecha_consulta": "2026-12-10 21:09:31",
+      "fecha_consulta": "2026-12-11 03:09:29",
       "fecha_sorteo": "10-12",
       "fecha_historial": "2026-12-10",
       "hora_sorteo": "3:00 PM",
@@ -239,7 +239,7 @@
       "origen": "etiqueta",
       "juego": "pega_3_3pm",
       "nombre_juego": "Pega 3 3:00 PM",
-      "fecha_consulta": "2026-12-10 21:09:31",
+      "fecha_consulta": "2026-12-11 03:09:29",
       "fecha_sorteo": "10-12",
       "fecha_historial": "2026-12-10",
       "hora_sorteo": "3:00 PM",
@@ -264,21 +264,21 @@
       "origen": "etiqueta",
       "juego": "diaria_9pm",
       "nombre_juego": "La Diaria 9:00 PM",
-      "fecha_consulta": "2026-12-10 21:09:31",
-      "fecha_sorteo": "09-12",
-      "fecha_historial": "2026-12-09",
+      "fecha_consulta": "2026-12-11 03:09:29",
+      "fecha_sorteo": "10-12",
+      "fecha_historial": "2026-12-10",
       "hora_sorteo": "9:00 PM",
-      "numero_ganador": "18",
+      "numero_ganador": "08",
       "numeros_individuales": [
-        "18",
-        "Ángel",
-        "2X",
+        "08",
+        "Conejo",
+        "JG",
         "8"
       ],
       "numeros_adicionales": [
-        "18",
-        "Ángel",
-        "2X",
+        "08",
+        "Conejo",
+        "JG",
         "8"
       ],
       "serie": null,
@@ -286,8 +286,8 @@
       "estado": "completado",
       "logo_url": "/logos/diaria_9pm.png",
       "extras": {
-        "figura": "Ángel",
-        "multiplicador": "2X",
+        "figura": "Conejo",
+        "multiplicador": "JG",
         "adicional": "8"
       }
     },
@@ -295,18 +295,18 @@
       "origen": "etiqueta",
       "juego": "premia2_9pm",
       "nombre_juego": "Premia 2 9:00 PM",
-      "fecha_consulta": "2026-12-10 21:09:31",
-      "fecha_sorteo": "09-12",
-      "fecha_historial": "2026-12-09",
+      "fecha_consulta": "2026-12-11 03:09:29",
+      "fecha_sorteo": "10-12",
+      "fecha_historial": "2026-12-10",
       "hora_sorteo": "9:00 PM",
-      "numero_ganador": "90",
+      "numero_ganador": "32",
       "numeros_individuales": [
-        "90",
-        "05"
+        "32",
+        "42"
       ],
       "numeros_adicionales": [
-        "90",
-        "05"
+        "32",
+        "42"
       ],
       "serie": null,
       "folio": null,
@@ -318,20 +318,20 @@
       "origen": "etiqueta",
       "juego": "pega_3_9pm",
       "nombre_juego": "Pega 3 9:00 PM",
-      "fecha_consulta": "2026-12-10 21:09:31",
-      "fecha_sorteo": "09-12",
-      "fecha_historial": "2026-12-09",
+      "fecha_consulta": "2026-12-11 03:09:29",
+      "fecha_sorteo": "10-12",
+      "fecha_historial": "2026-12-10",
       "hora_sorteo": "9:00 PM",
-      "numero_ganador": "51",
+      "numero_ganador": "40",
       "numeros_individuales": [
-        "51",
-        "64",
-        "40"
+        "40",
+        "62",
+        "14"
       ],
       "numeros_adicionales": [
-        "51",
-        "64",
-        "40"
+        "40",
+        "62",
+        "14"
       ],
       "serie": null,
       "folio": null,
