@@ -1,21 +1,21 @@
 {
-  "fecha": "2026-12-11",
-  "generado_en": "2026-12-12T03:09:41Z",
+  "fecha": "2026-12-12",
+  "generado_en": "2026-12-12T17:09:49Z",
   "juegos": {
     "juga3": {
-      "patrones": "Más frecuentes: 851(2v), 621(2v), 270(1v) en 30 sorteos analizados.",
-      "tendencias": "Los números 270, 492, 851 son frecuentes tanto en el historial como en sorteos recientes.",
+      "patrones": "Más frecuentes: 851(2v), 621(2v), 873(1v) en 30 sorteos analizados.",
+      "tendencias": "Los números 873, 270, 492 son frecuentes tanto en el historial como en sorteos recientes.",
       "sugerencias": [
         "851",
         "621",
-        "270"
+        "873"
       ],
       "advertencia": "La lotería es un juego de azar. Juega con responsabilidad.",
       "sorteos_analizados": 30
     },
     "pega_3": {
       "patrones": "Más frecuentes: 53(4v), 26(4v), 79(3v) en 90 sorteos analizados.",
-      "tendencias": "Los números 76, 79 son frecuentes tanto en el historial como en sorteos recientes.",
+      "tendencias": "Los números 76 son frecuentes tanto en el historial como en sorteos recientes.",
       "sugerencias": [
         "14-26-53",
         "04-26-38",
@@ -25,19 +25,19 @@
       "sorteos_analizados": 30
     },
     "premia2": {
-      "patrones": "Más frecuentes: 38(3v), 92(2v), 39(2v) en 60 sorteos analizados.",
-      "tendencias": "Los números 92, 38, 39 son frecuentes tanto en el historial como en sorteos recientes.",
+      "patrones": "Más frecuentes: 46(3v), 38(3v), 92(2v) en 60 sorteos analizados.",
+      "tendencias": "Los números 46, 92 son frecuentes tanto en el historial como en sorteos recientes.",
       "sugerencias": [
-        "49-92",
-        "49-90",
-        "05-38"
+        "32-38",
+        "32-49",
+        "05-46"
       ],
       "advertencia": "La lotería es un juego de azar. Juega con responsabilidad.",
       "sorteos_analizados": 30
     },
     "la_diaria": {
       "patrones": "Más frecuentes: 07(8v), 08(6v), 09(5v) en 60 sorteos analizados.",
-      "tendencias": "Los números 09, 08, 06 son frecuentes tanto en el historial como en sorteos recientes.",
+      "tendencias": "Los números 09, 08, 04 son frecuentes tanto en el historial como en sorteos recientes.",
       "sugerencias": [
         "07",
         "08",
